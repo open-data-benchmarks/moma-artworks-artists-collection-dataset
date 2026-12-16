@@ -1,0 +1,158 @@
+{
+  "repo": "moma-artworks-artists-collection-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "artworks.parquet",
+      "rows": 130233,
+      "bytes": 4962207,
+      "columns": [
+        {
+          "column": "Artwork ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Artist ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Medium",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Dimensions",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Acquisition Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Credit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Catalogue",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Department",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Classification",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Object Number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Diameter (cm)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Circumference (cm)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Height (cm)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Length (cm)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Width (cm)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Depth (cm)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Weight (kg)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Duration (s)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column21",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column22",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column23",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column24",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column25",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column26",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column27",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "artists.parquet",
+      "rows": 15091,
+      "bytes": 197327,
+      "columns": [
+        {
+          "column": "Artist ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Nationality",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Birth Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Death Year",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
